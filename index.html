@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Application Form</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="form-card">
+
+    <!-- Stepper -->
+    <div class="stepper">
+      <div class="step-item">
+        <div class="step-num active">1</div>
+        <span class="step-label active">Personal Info</span>
+      </div>
+      <div class="step-line"></div>
+      <div class="step-item">
+        <div class="step-num inactive">2</div>
+        <span class="step-label inactive">Academic Info</span>
+      </div>
+      <div class="step-line"></div>
+      <div class="step-item">
+        <div class="step-num inactive">3</div>
+        <span class="step-label inactive">Requirements</span>
+      </div>
+    </div>
+
+    <!-- Form Body -->
+    <div class="form-body">
+      <div class="form-title">Step 1: Personal Information</div>
+
+      <div class="two-col">
+
+        <!-- Left Column -->
+        <div class="col">
+          <div class="section-head">Core Identity</div>
+
+          <div class="field">
+            <label for="full-name">Full Name</label>
+            <input id="full-name" type="text" placeholder="Enter your full name" />
+          </div>
+
+          <div class="field">
+            <label for="email">Email Address</label>
+            <input id="email" type="email" placeholder="email@example.com" />
+          </div>
+
+          <div class="field">
+            <label for="address">Address</label>
+            <input id="address" type="text" placeholder="Street, City, Province" />
+          </div>
+
+          <div class="row-2">
+            <div class="field">
+              <label for="religion">Religion</label>
+              <select id="religion">
+                <option>Iglesia ni Cristo</option>
+                <option>Roman Catholic</option>
+                <option>Islam</option>
+                <option>Born Again Christian</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="gender">Gender</label>
+              <select id="gender">
+                <option>Male</option>
+                <option>Female</option>
+                <option>Prefer not to say</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="dob">Date of Birth</label>
+            <input id="dob" type="date" />
+          </div>
+        </div>
+
+        <!-- Right Column -->
+        <div class="col">
+          <div class="section-head">Background Details</div>
+
+          <div class="field">
+            <label for="citizenship">Citizenship</label>
+            <input id="citizenship" type="text" placeholder="Filipino" />
+          </div>
+
+          <div class="field">
+            <label for="contact">Contact Number</label>
+            <input id="contact" type="tel" placeholder="0912 345 6789" />
+          </div>
+
+          <div class="section-head mt">Parental Details</div>
+
+          <div class="field">
+            <label for="father-name">Father's Name</label>
+            <input id="father-name" type="text" placeholder="First M. Last" />
+          </div>
+
+          <div class="field">
+            <label for="father-occ">Father's Occupation</label>
+            <input id="father-occ" type="text" placeholder="Occupation" />
+          </div>
+
+          <div class="field">
+            <label for="mother-name">Mother's Name</label>
+            <input id="mother-name" type="text" placeholder="First M. Last" />
+          </div>
+
+          <div class="field">
+            <label for="mother-occ">Mother's Occupation</label>
+            <input id="mother-occ" type="text" placeholder="Occupation" />
+          </div>
+
+          <div class="row-2">
+            <div class="field">
+              <label for="income">Estimated Household Income</label>
+              <input id="income" type="text" placeholder="e.g. ₱20,000/mo" />
+            </div>
+            <div class="field">
+              <label for="family-size">Family Size</label>
+              <input id="family-size" type="number" placeholder="e.g. 5" min="1" />
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Footer -->
+   <div class="footer">
+      <button class="btn-draft">Save Draft</button>
+     <button class="btn-next" onclick="window.location.href='academic.html'">
+  Next: Academic Info
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="5" y1="12" x2="19" y2="12"></line>
+    <polyline points="12 5 19 12 12 19"></polyline>
+  </svg>
+</button>
+    </div>
+
+  </div>
+
+
+  </div>
+
+</body>
+</html>

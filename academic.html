@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Application Form - Academic Info</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="form-card">
+
+    <!-- Stepper -->
+    <div class="stepper">
+      <div class="step-item">
+        <div class="step-num inactive">1</div>
+        <span class="step-label inactive">Personal Info</span>
+      </div>
+      <div class="step-line"></div>
+      <div class="step-item">
+        <div class="step-num active">2</div>
+        <span class="step-label active">Academic Info</span>
+      </div>
+      <div class="step-line"></div>
+      <div class="step-item">
+        <div class="step-num inactive">3</div>
+        <span class="step-label inactive">Requirements</span>
+      </div>
+    </div>
+
+    <!-- Form Body -->
+    <div class="form-body">
+      <div class="form-title">Step 2: Academic Information</div>
+
+      <div class="section-head">Academic Details</div>
+
+      <div class="field">
+        <label for="college">College / University</label>
+        <input id="college" type="text" placeholder="Enter your school name" />
+      </div>
+
+      <div class="field">
+        <label for="school-address">School Address</label>
+        <input id="school-address" type="text" placeholder="Street, City, Province" />
+      </div>
+
+      <div class="field">
+        <label for="course">Course</label>
+        <input id="course" type="text" placeholder="e.g. BS Computer Science" />
+      </div>
+
+      <div class="field">
+        <label for="year-level">Year Level</label>
+        <select id="year-level">
+          <option>1st Year</option>
+          <option>2nd Year</option>
+          <option>3rd Year</option>
+          <option>4th Year</option>
+          <option>5th Year</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="gpa">GPA / Average</label>
+        <input id="gpa" type="text" placeholder="e.g. 1.75" />
+      </div>
+
+      <div class="field">
+        <label for="acad-year">Academic Year</label>
+        <input id="acad-year" type="text" placeholder="e.g. 2025–2026" />
+      </div>
+
+      <div class="field">
+        <label for="semester">Semester</label>
+        <select id="semester">
+          <option>1st Semester</option>
+          <option>2nd Semester</option>
+          <option>Summer</option>
+        </select>
+      </div>
+
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      <button class="btn-draft">Save Draft</button>
+      <button class="btn-next" onclick="window.location.href='requirements.html'">
+        Next
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="5" y1="12" x2="19" y2="12"></line>
+          <polyline points="12 5 19 12 12 19"></polyline>
+        </svg>
+      </button>
+    </div>
+
+  </div>
+
+</body>
+</html>

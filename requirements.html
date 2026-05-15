@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Application Form - Requirements</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="form-card">
+
+    <!-- Stepper -->
+    <div class="stepper">
+      <div class="step-item">
+        <div class="step-num inactive">1</div>
+        <span class="step-label inactive">Personal Info</span>
+      </div>
+      <div class="step-line"></div>
+      <div class="step-item">
+        <div class="step-num inactive">2</div>
+        <span class="step-label inactive">Academic Info</span>
+      </div>
+      <div class="step-line"></div>
+      <div class="step-item">
+        <div class="step-num active">3</div>
+        <span class="step-label active">Requirements</span>
+      </div>
+    </div>
+
+    <!-- Form Body -->
+    <div class="form-body">
+      <div class="form-title">Requirements</div>
+
+      <!-- Upload: Copy of Enrollment Form -->
+      <div class="upload-field">
+        <label>Copy of Enrollment Form</label>
+        <div class="upload-box active" onclick="document.getElementById('enrollment').click()">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="17 8 12 3 7 8"></polyline>
+            <line x1="12" y1="3" x2="12" y2="15"></line>
+          </svg>
+          <span id="enrollment-label">Click to upload</span>
+        </div>
+        <input id="enrollment" type="file" accept=".pdf,.jpg,.jpeg,.png"
+          onchange="updateLabel(this, 'enrollment-label')" />
+      </div>
+
+      <!-- Upload: Copy of Barangay Endorsement -->
+      <div class="upload-field">
+        <label>Copy of Barangay Endorsement</label>
+        <div class="upload-box" onclick="document.getElementById('barangay').click()">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="17 8 12 3 7 8"></polyline>
+            <line x1="12" y1="3" x2="12" y2="15"></line>
+          </svg>
+          <span id="barangay-label">Click to upload</span>
+        </div>
+        <input id="barangay" type="file" accept=".pdf,.jpg,.jpeg,.png"
+          onchange="updateLabel(this, 'barangay-label')" />
+      </div>
+
+      <!-- Upload: School ID -->
+      <div class="upload-field">
+        <label>School ID</label>
+        <div class="upload-box" onclick="document.getElementById('school-id').click()">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="17 8 12 3 7 8"></polyline>
+            <line x1="12" y1="3" x2="12" y2="15"></line>
+          </svg>
+          <span id="school-id-label">Click to upload</span>
+        </div>
+        <input id="school-id" type="file" accept=".pdf,.jpg,.jpeg,.png"
+          onchange="updateLabel(this, 'school-id-label')" />
+      </div>
+
+      <!-- Upload: Grade 12 Grades -->
+      <div class="upload-field">
+        <label>If incoming first yr college, 1 copy of Grade 12 grades</label>
+        <div class="upload-box" onclick="document.getElementById('grades').click()">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="17 8 12 3 7 8"></polyline>
+            <line x1="12" y1="3" x2="12" y2="15"></line>
+          </svg>
+          <span id="grades-label">Click to upload</span>
+        </div>
+        <input id="grades" type="file" accept=".pdf,.jpg,.jpeg,.png"
+          onchange="updateLabel(this, 'grades-label')" />
+      </div>
+
+      <!-- Upload: 4Ps Certificate -->
+      <div class="upload-field">
+        <label>If 4ps member, 1 copy of 4ps Certificate</label>
+        <div class="upload-box" onclick="document.getElementById('4ps').click()">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="17 8 12 3 7 8"></polyline>
+            <line x1="12" y1="3" x2="12" y2="15"></line>
+          </svg>
+          <span id="4ps-label">Click to upload</span>
+        </div>
+        <input id="4ps" type="file" accept=".pdf,.jpg,.jpeg,.png"
+          onchange="updateLabel(this, '4ps-label')" />
+      </div>
+
+      <!-- Upload: Proof of Income -->
+      <div class="upload-field">
+        <label>Proof of Income (Certificate of Indigency)</label>
+        <div class="upload-box" onclick="document.getElementById('income').click()">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="17 8 12 3 7 8"></polyline>
+            <line x1="12" y1="3" x2="12" y2="15"></line>
+          </svg>
+          <span id="income-label">Click to upload</span>
+        </div>
+        <input id="income" type="file" accept=".pdf,.jpg,.jpeg,.png"
+          onchange="updateLabel(this, 'income-label')" />
+      </div>
+
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      <button class="btn-draft">Save Draft</button>
+      <button class="btn-next" onclick="alert('Application submitted!')">
+        Submit
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="20 6 9 17 4 12"></polyline>
+        </svg>
+      </button>
+    </div>
+
+  </div>
+
+  <script>
+    function updateLabel(input, labelId) {
+      const label = document.getElementById(labelId);
+      if (input.files && input.files[0]) {
+        label.textContent = input.files[0].name;
+        input.closest('.upload-field').querySelector('.upload-box').classList.add('uploaded');
+      }
+    }
+  </script>
+
+</body>
+</html>
